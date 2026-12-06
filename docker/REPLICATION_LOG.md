@@ -62,7 +62,8 @@ OK
 ## How to reproduce
 
 ```bash
-cd /data/ecervera/OSRR/IROS/2015/repos/chili-epfl__pyrobots
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/chili-epfl__pyrobots.git
+cd chili-epfl__pyrobots
 docker build --progress=plain -t osrr/chili-epfl__pyrobots:demo .
 docker run --rm --name osrr_pyrobots osrr/chili-epfl__pyrobots:demo
 # upstream tests only:
