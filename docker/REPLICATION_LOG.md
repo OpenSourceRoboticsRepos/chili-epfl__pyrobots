@@ -10,7 +10,7 @@ ros: none (optional ROS 1 support not exercised)
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, .dockerignore, docker/demo/run_demo.sh, docker/demo/demo.py, docker/shims/decorators.py, docker/shims/signals.py
 base_image: python:2.7.18-slim-buster
-gpu_required: no
+gpu_required: "no"
 data: none
 demo: simulated mobile robot exercising pyRobots actions-as-futures, cancellation, resource locks, compound resources, events, sub-action cancellation and pose frames (8 checks) + upstream unittests
 run_command: docker build --progress=plain -t osrr/chili-epfl__pyrobots:demo . && docker run --rm --name osrr_pyrobots osrr/chili-epfl__pyrobots:demo
@@ -20,7 +20,7 @@ fixes: pinned Python 2.7.18 + futures 3.3.0 + numpy 1.16.6 (code is py2-only); a
 image_size: 225 MB
 build_minutes: 1
 work_minutes: 25
-date: 2026-12-04
+date: "2026-12-04"
 ---
 
 ## Summary
