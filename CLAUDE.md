@@ -34,3 +34,10 @@ python testing/base.py                                     # 3 unittests (needs 
 docker build --progress=plain -t osrr/chili-epfl__pyrobots:demo .
 docker run --rm --name osrr_pyrobots osrr/chili-epfl__pyrobots:demo
 ```
+
+<!-- osrr-prebuilt-image -->
+- Prebuilt image (instead of building): the fork's GitHub Actions workflow (`.github/workflows/osrr-docker.yml`)
+  builds this Dockerfile on every push to `osrr-replication` and publishes it as a public package (linux/amd64):
+  `docker pull ghcr.io/opensourceroboticsrepos/chili-epfl__pyrobots:demo`
+  `docker tag ghcr.io/opensourceroboticsrepos/chili-epfl__pyrobots:demo osrr/chili-epfl__pyrobots:demo`
+  then use the same `docker run` command as above. The demo itself still runs locally (data/GPU as noted above).
